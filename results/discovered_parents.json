@@ -1,0 +1,144 @@
+{
+  "1s": {
+    "all_features": [
+      "BTC_ret",
+      "BTC_ofi",
+      "ETH_ret",
+      "ETH_ofi",
+      "SOL_ret",
+      "SOL_ofi",
+      "BNB_ret",
+      "BNB_ofi",
+      "XRP_ret",
+      "XRP_ofi"
+    ],
+    "pc_parents": [
+      "BNB_ofi",
+      "BTC_ofi",
+      "ETH_ofi",
+      "SOL_ret",
+      "XRP_ret"
+    ],
+    "fci_parents_strict": [
+      "BNB_ofi",
+      "BTC_ofi",
+      "ETH_ofi",
+      "SOL_ret",
+      "XRP_ret"
+    ],
+    "fci_parents_possible": [
+      "BNB_ofi",
+      "BTC_ofi",
+      "ETH_ofi",
+      "SOL_ret",
+      "XRP_ret"
+    ],
+    "fci_confounded_with_target": [
+      "SOL_ofi",
+      "XRP_ofi"
+    ],
+    "directlingam_parents": [
+      "BNB_ofi",
+      "BTC_ret",
+      "XRP_ofi"
+    ],
+    "varlingam_parents": [
+      "BNB_ofi",
+      "BTC_ofi",
+      "BTC_ret",
+      "ETH_ofi",
+      "ETH_ret",
+      "SOL_ofi",
+      "SOL_ret",
+      "XRP_ofi",
+      "XRP_ret"
+    ]
+  },
+  "10s": {
+    "all_features": [
+      "BTC_ret",
+      "BTC_ofi",
+      "ETH_ret",
+      "ETH_ofi",
+      "SOL_ret",
+      "SOL_ofi",
+      "BNB_ret",
+      "BNB_ofi",
+      "XRP_ret",
+      "XRP_ofi"
+    ],
+    "pc_parents": [
+      "BTC_ofi",
+      "ETH_ofi",
+      "XRP_ofi"
+    ],
+    "fci_parents_strict": [],
+    "fci_parents_possible": [],
+    "fci_confounded_with_target": [
+      "BTC_ofi",
+      "ETH_ofi"
+    ],
+    "directlingam_parents": [
+      "BTC_ofi",
+      "BTC_ret",
+      "ETH_ofi",
+      "ETH_ret",
+      "SOL_ofi",
+      "XRP_ofi"
+    ],
+    "varlingam_parents": [
+      "BTC_ofi",
+      "BTC_ret",
+      "ETH_ret",
+      "XRP_ret"
+    ]
+  },
+  "1min": {
+    "all_features": [
+      "BTC_ret",
+      "BTC_ofi",
+      "ETH_ret",
+      "ETH_ofi",
+      "SOL_ret",
+      "SOL_ofi",
+      "BNB_ret",
+      "BNB_ofi",
+      "XRP_ret",
+      "XRP_ofi"
+    ],
+    "pc_parents": [],
+    "fci_parents_strict": [],
+    "fci_parents_possible": [],
+    "fci_confounded_with_target": [],
+    "directlingam_parents": [
+      "BTC_ret",
+      "ETH_ret"
+    ],
+    "varlingam_parents": [
+      "BNB_ofi",
+      "BTC_ret",
+      "ETH_ofi",
+      "ETH_ret"
+    ]
+  },
+  "5min": {
+    "all_features": [
+      "BTC_ret",
+      "BTC_ofi",
+      "ETH_ret",
+      "ETH_ofi",
+      "SOL_ret",
+      "SOL_ofi",
+      "BNB_ret",
+      "BNB_ofi",
+      "XRP_ret",
+      "XRP_ofi"
+    ],
+    "pc_parents": [],
+    "fci_parents_strict": [],
+    "fci_parents_possible": [],
+    "fci_confounded_with_target": [],
+    "directlingam_parents": [],
+    "varlingam_parents": []
+  }
+}

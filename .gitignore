@@ -1,0 +1,7 @@
+# Virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Raw and processed data (reproducible via download_data.py & preprocess.py)
+data/

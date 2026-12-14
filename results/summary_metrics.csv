@@ -1,0 +1,5 @@
+timescale,train_rows,pc_total_edges,pc_directed,pc_undirected,fci_total_edges,fci_directed,fci_bidirected_confounders,fci_partial,directlingam_total_edges,varlingam_B0_instantaneous,varlingam_B1_lagged,varlingam_inst_ratio
+1s,129599,40,34,6,40,18,14,8,51,43,60,0.417
+10s,12959,29,27,2,28,13,13,2,44,40,47,0.46
+1min,2159,21,20,1,21,5,15,1,36,34,21,0.618
+5min,431,12,11,1,12,7,1,4,19,16,5,0.762
